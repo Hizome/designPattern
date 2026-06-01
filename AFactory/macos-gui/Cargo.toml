@@ -1,0 +1,20 @@
+[package]
+# 声明 macos-gui 包
+
+name = "macos-gui"
+# 包名
+
+version = "0.1.0"
+# 版本号
+
+edition = "2024"
+# Rust 2024 edition
+
+[dependencies]
+# 依赖声明区域
+
+gui = { path = "../gui" }
+# 声明对 gui crate 的依赖
+# path = "../gui" 表示这是一个本地路径依赖，从当前目录的父目录进入 gui 目录
+# 这种本地依赖方式常用于 workspace 内的 crate 互相引用
+# 不需要发布到 crates.io，Cargo 直接从本地文件系统读取

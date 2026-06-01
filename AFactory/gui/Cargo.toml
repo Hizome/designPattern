@@ -1,0 +1,13 @@
+[package]
+# 声明这是一个 Rust 包（package）
+
+name = "gui"
+# 包的名字，也是 crate 的名字
+# 其他 crate 通过这个名字引用它
+
+version = "0.1.0"
+# 语义化版本号，格式为 主版本.次版本.修订号
+
+edition = "2024"
+# 指定 Rust 语言版本为 2024 edition
+# edition 是 Rust 的兼容性机制，允许语言在不破坏旧代码的情况下演进

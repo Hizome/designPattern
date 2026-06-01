@@ -1,0 +1,24 @@
+[package]
+# 声明 app 包（可执行程序）
+
+name = "app"
+# 包名
+
+version = "0.1.0"
+# 版本号
+
+edition = "2024"
+# Rust 2024 edition
+
+[dependencies]
+# 依赖声明
+
+gui = { path = "../gui" }
+# 依赖接口定义 crate
+
+macos-gui = { path = "../macos-gui" }
+# 依赖 Mac 平台实现
+
+windows-gui = { path = "../windows-gui" }
+# 依赖 Windows 平台实现
+# app 需要同时链接两个具体实现，因为它要在代码里选择使用哪一个

@@ -1,0 +1,12 @@
+[workspace]
+# 声明这是一个 Cargo Workspace（工作区）
+# Workspace 允许在一个根目录下管理多个相互关联的 crate
+
+members = ["gui", "macos-gui", "windows-gui", "app", "app-dyn"]
+# 列出所有属于这个 workspace 的 member crate
+# 每个字符串都是一个相对于当前 Cargo.toml 的目录路径
+# Cargo 会为每个 member 单独编译，并管理它们之间的依赖关系
+
+resolver = "2"
+# 指定依赖解析器版本为 2
+# 这是 Rust 2021 edition 推荐的解析器，能更好地处理 workspace 中不同 crate 的依赖版本冲突
