@@ -1,0 +1,6 @@
+[package] # 声明这是一个 Cargo 包。 
+name = "rust-gof-patterns" # 设置包名，运行时会生成同名二进制。 
+version = "0.1.0" # 设置示例项目版本号。 
+edition = "2021" # 使用 Rust 2021 edition，语法稳定且现代。 
+
+[dependencies] # 本示例只使用标准库，所以依赖列表为空。 
